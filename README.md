@@ -14,6 +14,12 @@ The app is a single-page Next.js website with Tailwind styling and client-side s
 
 Rank cards show the insignia and a plain visual description, then ask for both the rank name and pay grade. Rank names accept canonical titles or abbreviations, and pay grades accept forms like `E4` or `E-4`.
 
+## Deployment
+
+The canonical URL, social previews, structured data, and sitemap use `https://greenbookstudyguide.com`. Set `NEXT_PUBLIC_SITE_URL` at build time to use another domain.
+
+Vercel production deployments use Web Analytics for page views and Speed Insights for browser performance. The app keeps answers and scores in the browser. Local and preview builds skip both integrations.
+
 ## Source Material
 
 The study material is based on `TP600-4 The Soldiers Green Book_Aug 2025.pdf`, included in this repository.
