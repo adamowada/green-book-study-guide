@@ -20,6 +20,8 @@ The canonical URL, social previews, structured data, and sitemap use `https://gr
 
 Vercel production deployments use Web Analytics for page views and Speed Insights for browser performance. The app keeps answers and scores in the browser. Local and preview builds skip both integrations.
 
+Vercel installs from the lockfile with `npm ci`, just like GitHub Actions. The commands in `vercel.json` remove the unsupported `npm_config_cache_dir` variable from npm's environment during installation and build. They can revert to the defaults when Vercel stops setting it.
+
 ## Source Material
 
 The study material is based on `TP600-4 The Soldiers Green Book_Aug 2025.pdf`, included in this repository.
